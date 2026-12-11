@@ -1,0 +1,14 @@
+# Fictional brands and their official domains (one per line: name, domain)
+[brands]
+Acme Bank, acmebank.example
+Contoso, contoso.example
+
+# Link-shortener domains (one per line)
+[shorteners]
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+rebrand.ly

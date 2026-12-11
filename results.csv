@@ -1,0 +1,11 @@
+id,label,score,reasons
+S1,Low,0,No warning signs found
+S2,Low,0,No warning signs found
+S3,Low,0,No warning signs found
+S4,Medium,4,+4 asks for sensitive data: password
+S5,Low,1,+1 attachment: route_map.pdf
+X1,High,13,"+4 urgent wording: immediately, urgent, suspended | +4 asks for sensitive data: password | +5 domain imitates Acme Bank: acmebnak.example"
+X2,High,7,+4 asks for sensitive data: card details | +3 shortened link: bit.ly
+X3,High,8,"+4 urgent wording: today, will be locked | +4 risky attachment: Invoice_2041.scr"
+X4,High,8,+4 asks for sensitive data: otp | +4 link to raw IP address: 203.0.113.45
+X5,Low,0,No warning signs found
